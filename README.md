@@ -17,6 +17,7 @@ A lightweight macOS menu bar utility that automatically switches your system **H
   - **Restore Original Hot Corners**: Captures your exact `com.apple.dock` Hot Corner snapshot before switching into a profile (preserving it across direct switches between watched apps) and restores it when you leave.
   - **Custom Fallback**: Always revert to a chosen fallback Hot Corner layout whenever no watched app is active.
 - **Dock Refresh & Debouncing**: Only writes to `com.apple.dock` and restarts the Dock when corner settings actually change, with a configurable switch debounce (`0–500 ms`) to prevent flickering during rapid `⌘Tab` switching.
+- **Launch at Login**: Optional auto-start on reboot via macOS `SMAppService` (**Restore & Behavior → Start automatically at login**), integrated with System Settings → General → Login Items.
 
 ## Requirements
 
@@ -85,6 +86,7 @@ HotCornerSwitcher/
 │   ├── Services/
 │   │   ├── AppMonitorService.swift         # NSWorkspace + process/window inspection
 │   │   ├── DockHotCornerService.swift      # com.apple.dock CFPreferences & Dock reload
+│   │   ├── LaunchAtLoginService.swift      # SMAppService auto-start on login/reboot
 │   │   ├── PersistenceService.swift        # JSON state persistence
 │   │   └── WineProcessClassifier.swift     # Wine/CrossOver/NotProton .exe detection
 │   ├── ViewModels/

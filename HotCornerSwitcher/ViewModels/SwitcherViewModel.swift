@@ -12,6 +12,7 @@ final class SwitcherViewModel: ObservableObject {
     @Published private(set) var frontmostApp: RunningAppInfo?
     @Published private(set) var runningApps: [RunningAppInfo] = []
     @Published private(set) var activityLog: [ActivityLogEntry] = []
+    @Published private(set) var launchAtLoginStatus: LaunchAtLoginStatus
     @Published var lastError: String?
 
     @Published var profiles: [HotCornerProfile] {
@@ -29,6 +30,7 @@ final class SwitcherViewModel: ObservableObject {
     private let dockStore: HotCornerStore
     private let workspace: WorkspaceProviding
     private let persistence: StatePersisting
+    private let launchAtLogin: LaunchAtLoginProviding
     private let selfBundleIdentifier: String
     private var debounceTask: Task<Void, Never>?
     private var isBootstrapping = true
@@ -37,11 +39,13 @@ final class SwitcherViewModel: ObservableObject {
         dockStore: HotCornerStore = SystemDockHotCornerService(),
         workspace: WorkspaceProviding = SystemWorkspaceProvider(),
         persistence: StatePersisting = JSONPersistenceService(),
+        launchAtLogin: LaunchAtLoginProviding = SystemLaunchAtLoginService(),
         selfBundleIdentifier: String = Bundle.main.bundleIdentifier ?? "com.hotcornerswitcher.app"
     ) {
         self.dockStore = dockStore
         self.workspace = workspace
         self.persistence = persistence
+        self.launchAtLogin = launchAtLogin
         self.selfBundleIdentifier = selfBundleIdentifier
 
         let loaded = persistence.load()
@@ -54,6 +58,7 @@ final class SwitcherViewModel: ObservableObject {
         self.settings = initialSettings
         self.originalSnapshot = loaded.pendingOriginalSnapshot
         self.currentSystemCorners = dockStore.readConfiguration()
+        self.launchAtLoginStatus = launchAtLogin.status
         self.isBootstrapping = false
 
         refreshWorkspaceSnapshot()
@@ -308,6 +313,30 @@ final class SwitcherViewModel: ObservableObject {
     func setWineProfileID(_ id: UUID?) {
         settings.wineProfileID = id
         evaluateNow(reason: "Global Wine profile changed")
+    }
+
+    func refreshLaunchAtLoginStatus() {
+        launchAtLoginStatus = launchAtLogin.status
+    }
+
+    func setLaunchAtLogin(_ enabled: Bool) {
+        lastError = nil
+        do {
+            try launchAtLogin.setEnabled(enabled)
+            launchAtLoginStatus = launchAtLogin.status
+            appendLog(
+                enabled ? "Enabled Launch at Login (auto-start on reboot)." : "Disabled Launch at Login.",
+                kind: .info
+            )
+        } catch {
+            launchAtLoginStatus = launchAtLogin.status
+            lastError = "Failed to update Launch at Login: \(error.localizedDescription)"
+            appendLog("Launch at Login update failed: \(error.localizedDescription)", kind: .warning)
+        }
+    }
+
+    func openLoginItemsSettings() {
+        launchAtLogin.openLoginItemsSettings()
     }
 
     func restoreOriginalNow() {

@@ -92,6 +92,23 @@ final class InMemoryPersistence: StatePersisting {
     func save(_ state: PersistedAppState) { self.state = state }
 }
 
+final class MockLaunchAtLoginService: LaunchAtLoginProviding {
+    var status: LaunchAtLoginStatus = .notRegistered
+    var shouldThrowOnUpdate = false
+    var openedSettingsCount = 0
+
+    func setEnabled(_ enabled: Bool) throws {
+        if shouldThrowOnUpdate {
+            throw NSError(domain: "LaunchAtLoginTest", code: 1, userInfo: [NSLocalizedDescriptionKey: "Approval failed"])
+        }
+        status = enabled ? .enabled : .notRegistered
+    }
+
+    func openLoginItemsSettings() {
+        openedSettingsCount += 1
+    }
+}
+
 @MainActor
 final class HotCornerSwitcherTests: XCTestCase {
     private func makeBaselineSnapshot() -> RawDockHotCornerSnapshot {
@@ -393,5 +410,36 @@ final class HotCornerSwitcherTests: XCTestCase {
         workspace.activate(finder)
         XCTAssertNil(vm.activeProfileID)
         XCTAssertEqual(vm.currentSystemCorners, initialSnapshot.configuration)
+    }
+
+    func testLaunchAtLoginToggleUpdatesStatusAndHandlesErrors() {
+        let dock = MockHotCornerStore(snapshot: makeBaselineSnapshot())
+        let workspace = MockWorkspaceProvider()
+        let persistence = InMemoryPersistence(state: .defaultState())
+        let launchAtLogin = MockLaunchAtLoginService()
+
+        let vm = SwitcherViewModel(
+            dockStore: dock,
+            workspace: workspace,
+            persistence: persistence,
+            launchAtLogin: launchAtLogin
+        )
+
+        XCTAssertEqual(vm.launchAtLoginStatus, .notRegistered)
+
+        vm.setLaunchAtLogin(true)
+        XCTAssertEqual(vm.launchAtLoginStatus, .enabled)
+        XCTAssertNil(vm.lastError)
+
+        vm.setLaunchAtLogin(false)
+        XCTAssertEqual(vm.launchAtLoginStatus, .notRegistered)
+
+        launchAtLogin.shouldThrowOnUpdate = true
+        vm.setLaunchAtLogin(true)
+        XCTAssertEqual(vm.launchAtLoginStatus, .notRegistered)
+        XCTAssertNotNil(vm.lastError)
+
+        vm.openLoginItemsSettings()
+        XCTAssertEqual(launchAtLogin.openedSettingsCount, 1)
     }
 }

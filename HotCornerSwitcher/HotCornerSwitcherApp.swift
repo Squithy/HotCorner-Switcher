@@ -22,7 +22,8 @@ struct HotCornerSwitcherApp: App {
             let vm = SwitcherViewModel(
                 dockStore: NoOpHotCornerStore(),
                 workspace: NoOpWorkspaceProvider(),
-                persistence: EphemeralPersistenceService()
+                persistence: EphemeralPersistenceService(),
+                launchAtLogin: NoOpLaunchAtLoginService()
             )
             _viewModel = StateObject(wrappedValue: vm)
         } else {
@@ -80,4 +81,10 @@ private final class EphemeralPersistenceService: StatePersisting {
     private var state = PersistedAppState.defaultState()
     func load() -> PersistedAppState { state }
     func save(_ state: PersistedAppState) { self.state = state }
+}
+
+private final class NoOpLaunchAtLoginService: LaunchAtLoginProviding {
+    var status: LaunchAtLoginStatus { .notRegistered }
+    func setEnabled(_ enabled: Bool) throws {}
+    func openLoginItemsSettings() {}
 }

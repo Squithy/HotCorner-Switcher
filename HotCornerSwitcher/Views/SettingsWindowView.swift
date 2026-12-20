@@ -54,6 +54,7 @@ struct SettingsWindowView: View {
         .onAppear {
             viewModel.refreshSystemCorners()
             viewModel.refreshWorkspaceSnapshot()
+            viewModel.refreshLaunchAtLoginStatus()
         }
     }
 
@@ -787,6 +788,25 @@ private struct RestoreAndBehaviorView: View {
 
                 GroupBox("System & Dock Behavior") {
                     VStack(alignment: .leading, spacing: 10) {
+                        Toggle("Start automatically at login (on reboot)", isOn: Binding(
+                            get: { viewModel.launchAtLoginStatus.isEnabled },
+                            set: { viewModel.setLaunchAtLogin($0) }
+                        ))
+                        HStack(spacing: 8) {
+                            Text(viewModel.launchAtLoginStatus.descriptionText)
+                                .font(.caption)
+                                .foregroundStyle(viewModel.launchAtLoginStatus == .requiresApproval ? .orange : .secondary)
+                            Spacer()
+                            if viewModel.launchAtLoginStatus == .requiresApproval || viewModel.launchAtLoginStatus == .unavailable {
+                                Button("Open Login Items…") {
+                                    viewModel.openLoginItemsSettings()
+                                }
+                                .controlSize(.small)
+                            }
+                        }
+
+                        Divider()
+
                         Toggle("Automatically restart Dock when Hot Corners change", isOn: $viewModel.settings.restartDockOnChange)
                         Text("macOS caches Hot Corner preferences inside the Dock process. Relaunching Dock takes ~0.1s and is only triggered when corner values actually change.")
                             .font(.caption)
