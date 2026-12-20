@@ -1,0 +1,482 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000010000000000000001 /* HotCornerSwitcherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000001 /* HotCornerSwitcherApp.swift */; };
+		AA0000020000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000020000000000000001 /* Assets.xcassets */; };
+		AA0000030000000000000001 /* HotCornerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000030000000000000001 /* HotCornerModels.swift */; };
+		AA0000040000000000000001 /* DockHotCornerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000040000000000000001 /* DockHotCornerService.swift */; };
+		AA0000050000000000000001 /* AppMonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000050000000000000001 /* AppMonitorService.swift */; };
+		AA0000060000000000000001 /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000060000000000000001 /* PersistenceService.swift */; };
+		AA0000070000000000000001 /* SwitcherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000001 /* SwitcherViewModel.swift */; };
+		AA0000080000000000000001 /* HotCornerGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000080000000000000001 /* HotCornerGridView.swift */; };
+		AA0000090000000000000001 /* MenuBarPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000090000000000000001 /* MenuBarPopoverView.swift */; };
+		AA0000100000000000000001 /* SettingsWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000100000000000000001 /* SettingsWindowView.swift */; };
+		AA0000110000000000000001 /* HotCornerSwitcherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000110000000000000001 /* HotCornerSwitcherTests.swift */; };
+		AA0000130000000000000001 /* WineProcessClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000130000000000000001 /* WineProcessClassifier.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CC0000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = PP0000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = TT0000010000000000000001;
+			remoteInfo = HotCornerSwitcher;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BB0000000000000000000001 /* HotCornerSwitcher.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HotCornerSwitcher.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000000000000000000002 /* HotCornerSwitcherTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HotCornerSwitcherTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000010000000000000001 /* HotCornerSwitcherApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotCornerSwitcherApp.swift; sourceTree = "<group>"; };
+		BB0000020000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB0000030000000000000001 /* HotCornerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotCornerModels.swift; sourceTree = "<group>"; };
+		BB0000040000000000000001 /* DockHotCornerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockHotCornerService.swift; sourceTree = "<group>"; };
+		BB0000050000000000000001 /* AppMonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMonitorService.swift; sourceTree = "<group>"; };
+		BB0000060000000000000001 /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
+		BB0000070000000000000001 /* SwitcherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwitcherViewModel.swift; sourceTree = "<group>"; };
+		BB0000080000000000000001 /* HotCornerGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotCornerGridView.swift; sourceTree = "<group>"; };
+		BB0000090000000000000001 /* MenuBarPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPopoverView.swift; sourceTree = "<group>"; };
+		BB0000100000000000000001 /* SettingsWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowView.swift; sourceTree = "<group>"; };
+		BB0000110000000000000001 /* HotCornerSwitcherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotCornerSwitcherTests.swift; sourceTree = "<group>"; };
+		BB0000120000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000130000000000000001 /* WineProcessClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WineProcessClassifier.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FF0000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FF0000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GG0000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				GG0000020000000000000001 /* HotCornerSwitcher */,
+				GG0000030000000000000001 /* HotCornerSwitcherTests */,
+				GG0000040000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GG0000020000000000000001 /* HotCornerSwitcher */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000001 /* HotCornerSwitcherApp.swift */,
+				GG0000050000000000000001 /* Models */,
+				GG0000060000000000000001 /* Services */,
+				GG0000070000000000000001 /* ViewModels */,
+				GG0000080000000000000001 /* Views */,
+				BB0000020000000000000001 /* Assets.xcassets */,
+				BB0000120000000000000001 /* Info.plist */,
+			);
+			path = HotCornerSwitcher;
+			sourceTree = "<group>";
+		};
+		GG0000030000000000000001 /* HotCornerSwitcherTests */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000110000000000000001 /* HotCornerSwitcherTests.swift */,
+			);
+			path = HotCornerSwitcherTests;
+			sourceTree = "<group>";
+		};
+		GG0000040000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000001 /* HotCornerSwitcher.app */,
+				BB0000000000000000000002 /* HotCornerSwitcherTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GG0000050000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000030000000000000001 /* HotCornerModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GG0000060000000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000040000000000000001 /* DockHotCornerService.swift */,
+				BB0000050000000000000001 /* AppMonitorService.swift */,
+				BB0000060000000000000001 /* PersistenceService.swift */,
+				BB0000130000000000000001 /* WineProcessClassifier.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		GG0000070000000000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000070000000000000001 /* SwitcherViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		GG0000080000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000080000000000000001 /* HotCornerGridView.swift */,
+				BB0000090000000000000001 /* MenuBarPopoverView.swift */,
+				BB0000100000000000000001 /* SettingsWindowView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TT0000010000000000000001 /* HotCornerSwitcher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000020000000000000001 /* Build configuration list for PBXNativeTarget "HotCornerSwitcher" */;
+			buildPhases = (
+				SS0000010000000000000001 /* Sources */,
+				FF0000010000000000000001 /* Frameworks */,
+				RR0000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HotCornerSwitcher;
+			productName = HotCornerSwitcher;
+			productReference = BB0000000000000000000001 /* HotCornerSwitcher.app */;
+			productType = "com.apple.product-type.application";
+		};
+		TT0000020000000000000001 /* HotCornerSwitcherTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000030000000000000001 /* Build configuration list for PBXNativeTarget "HotCornerSwitcherTests" */;
+			buildPhases = (
+				SS0000020000000000000001 /* Sources */,
+				FF0000020000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DD0000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = HotCornerSwitcherTests;
+			productName = HotCornerSwitcherTests;
+			productReference = BB0000000000000000000002 /* HotCornerSwitcherTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PP0000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					TT0000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					TT0000020000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = TT0000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = CL0000010000000000000001 /* Build configuration list for PBXProject "HotCornerSwitcher" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GG0000010000000000000001;
+			productRefGroup = GG0000040000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TT0000010000000000000001 /* HotCornerSwitcher */,
+				TT0000020000000000000001 /* HotCornerSwitcherTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RR0000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000020000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SS0000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000010000000000000001 /* HotCornerSwitcherApp.swift in Sources */,
+				AA0000030000000000000001 /* HotCornerModels.swift in Sources */,
+				AA0000040000000000000001 /* DockHotCornerService.swift in Sources */,
+				AA0000050000000000000001 /* AppMonitorService.swift in Sources */,
+				AA0000060000000000000001 /* PersistenceService.swift in Sources */,
+				AA0000070000000000000001 /* SwitcherViewModel.swift in Sources */,
+				AA0000080000000000000001 /* HotCornerGridView.swift in Sources */,
+				AA0000090000000000000001 /* MenuBarPopoverView.swift in Sources */,
+				AA0000100000000000000001 /* SettingsWindowView.swift in Sources */,
+				AA0000130000000000000001 /* WineProcessClassifier.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		SS0000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000110000000000000001 /* HotCornerSwitcherTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DD0000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = TT0000010000000000000001 /* HotCornerSwitcher */;
+			targetProxy = CC0000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC0000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		BC0000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HotCornerSwitcher/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hotcornerswitcher.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BC0000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HotCornerSwitcher/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hotcornerswitcher.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BC0000050000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hotcornerswitcher.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HotCornerSwitcher.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HotCornerSwitcher";
+			};
+			name = Debug;
+		};
+		BC0000060000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hotcornerswitcher.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HotCornerSwitcher.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HotCornerSwitcher";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CL0000010000000000000001 /* Build configuration list for PBXProject "HotCornerSwitcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000010000000000000001 /* Debug */,
+				BC0000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CL0000020000000000000001 /* Build configuration list for PBXNativeTarget "HotCornerSwitcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000030000000000000001 /* Debug */,
+				BC0000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CL0000030000000000000001 /* Build configuration list for PBXNativeTarget "HotCornerSwitcherTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000050000000000000001 /* Debug */,
+				BC0000060000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PP0000010000000000000001 /* Project object */;
+}
